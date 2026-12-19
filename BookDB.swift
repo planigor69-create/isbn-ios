@@ -125,8 +125,8 @@ final class BookDB {
                             author: self.colString(stmt1, 2),
                             publisher: self.colString(stmt1, 3),
                             pubdate: self.colString(stmt1, 4),
-                            category: self.colString(stmt1, 5),
-                            summary: self.colString(stmt1, 6)
+                            summary: self.colString(stmt1, 6),
+                            category: self.colString(stmt1, 5)
                         ))
                     }
                 }
